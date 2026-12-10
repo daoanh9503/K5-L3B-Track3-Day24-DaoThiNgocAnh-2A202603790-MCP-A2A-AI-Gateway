@@ -177,7 +177,10 @@ async def shipment_agent(ctx: CaseContext, order_id: str, order_data: dict[str, 
         result["seller_late"] = handed > limit  # date AND time
     result["shipment_id"] = ship.get("shipment_id")
     result["carrier_id"] = ship.get("carrier_id")
-    code = "DELIVERED_LATE" if result["late"] else "DELIVERED_ON_TIME" if delivered else "NOT_DELIVERED"
+    if result["late"]:
+        code = "DELIVERED_LATE"
+    else:
+        code = "DELIVERED_ON_TIME" if delivered else "NOT_DELIVERED"
     ctx.handoff("shipment-agent", code, [ev["evidence_ref"]])
     return result
 
