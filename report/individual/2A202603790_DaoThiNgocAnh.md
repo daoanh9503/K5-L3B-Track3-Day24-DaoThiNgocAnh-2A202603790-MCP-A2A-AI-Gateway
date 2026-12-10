@@ -118,7 +118,7 @@ Một kịch bản naive crash hoặc gọi trùng, và cơ chế nào trong `re
 
 ## 5. Ghi nhận hỗ trợ
 
-- **AI:** Claude Code (Claude Opus 5.5) đọc repo, viết `solve_case` trong `workflow.py` (coordinator, các specialist agent, verifier), chạy thí nghiệm, và soạn nháp `ARCHITECTURE.md` cùng báo cáo này. Mình đã đọc lại code và có thể giải thích từng nhánh quyết định.
+- **AI:** Claude Code (Claude Opus 5.5), viết `solve_case` trong `workflow.py`, chạy thí nghiệm, và soạn nháp `ARCHITECTURE.md` cùng báo cáo này. Mình đã đọc lại code và có thể giải thích từng nhánh quyết định.
 - **Tài liệu:** README, `docs/GUIDE.md`, `docs/mock-server.md`, `docs/resilience.md`, `RUBRIC.md`, `contracts/schemas/l3a-output-v2.schema.json`.
 - **Người trao đổi:** không có.
 
